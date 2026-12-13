@@ -25,3 +25,5 @@ proyecto-base/
 python3 src/metricas.py
 python3 -m unittest discover -s tests -v
 ```
+
+Prueba de fetch y pull desde GitHub.
